@@ -1,0 +1,73 @@
+.notfound-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f4f6;
+  padding: 0 1rem;
+}
+
+.notfound-box {
+  text-align: center;
+  background: #ffffff;
+  padding: 2.5rem 3rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.notfound-title {
+  font-size: 4.5rem;
+  font-weight: bold;
+  color: #ef4444;
+  margin: 0;
+}
+
+.notfound-subtitle {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.notfound-text {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-top: 12px;
+}
+
+.notfound-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 25px;
+}
+
+.notfound-link,
+.notfound-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+  cursor: pointer;
+}
+
+.notfound-link {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.notfound-link:hover {
+  background: #1d4ed8;
+}
+
+.notfound-button {
+  background: #e5e7eb;
+  border: none;
+}
+
+.notfound-button:hover {
+  background: #d1d5db;
+}

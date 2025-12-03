@@ -1,0 +1,133 @@
+/* Full Page Background */
+.login-container {
+  height: 100vh;
+  width: 100%;
+  background-color: #0b1120;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #e0e0e0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Main Box */
+.login-box {
+  display: flex;
+  width: 900px;
+  height: 550px;
+  background: #111a2d;
+  border-radius: 18px;
+  box-shadow: 0 0 30px rgba(0, 255, 180, 0.15);
+  overflow: hidden;
+}
+
+/* Left Side */
+.login-left {
+  flex: 1;
+  padding: 60px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-left h2 {
+  color: #7dfcff;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.login-left p {
+  color: #a9b3c1;
+  margin-bottom: 40px;
+}
+
+/* Input Group */
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid rgba(0, 255, 180, 0.2);
+  border-radius: 8px;
+  background-color: #0d1627;
+  color: #e0e0e0;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #00ffc3;
+  box-shadow: 0 0 8px rgba(0, 255, 195, 0.3);
+}
+
+/* Options */
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  font-size: 13px;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #c2c9d2;
+}
+
+.options a {
+  color: #00ffc3;
+  text-decoration: none;
+}
+
+.options a:hover {
+  text-decoration: underline;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #00ffc3, #00b2ff);
+  border: none;
+  border-radius: 10px;
+  color: #0b1120;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(0, 255, 195, 0.4);
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 25px rgba(0, 255, 195, 0.7);
+}
+
+/* Right Side */
+.login-right {
+  flex: 1;
+  background: radial-gradient(circle at center, #0b162b, #050911);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image {
+  width: 80%;
+  max-height: 80%;
+  object-fit: contain;
+  filter: drop-shadow(0 0 10px rgba(0, 255, 195, 0.5));
+}
+
+/* Error */
+.error {
+  color: #ff5c5c;
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
